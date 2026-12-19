@@ -1,4 +1,4 @@
-# Fairmattech
+# Fairmat
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fairmattech is a technology company focused on providing advanced mathematical modeling tools and platforms for financial analytics, risk assessment, and data-driven decision making. The company offers APIs that enable integration of its modeling capabilities into enterprise systems, supporting complex calculations, scenario analysis, and predictive modeling. Fairmattech aims to empower businesses with robust, scalable solutions for quantitative analysis and automated workflows.
+Fairmattech is a technology company focused on providing advanced financial modeling tools and data analytics solutions for the investment sector. The firm offers a suite of APIs that enable clients to integrate sophisticated quantitative models, risk assessment, and portfolio optimization capabilities into their own applications. Fairmattech aims to democratize access to high‑quality financial analytics, supporting both institutional investors and fintech developers with reliable, scalable services.
 
-**Areas:** Company · Financial · Analytics · Modeling · API
+**Areas:** Finance · Analytics · Fintech · Modeling · Carbon Fiber Materials · Recycled Composites · Aerospace · Wind Energy · Sporting Goods · Construction · Automotive · Defense
 
-## Fairmattech on APIs.io
+## Fairmat on APIs.io
 
-Everything profiled for Fairmattech is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fairmattech/](https://apis.io/providers/fairmattech/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Fairmat is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fairmattech/](https://apis.io/providers/fairmattech/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -80,21 +80,23 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Fairmattech Domain Security](https://apis.io/security/fairmattech/fairmattech-domain-security/)
+- [Fairmat Domain Security](https://apis.io/security/fairmattech/fairmattech-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/fairmattech)
+- [Website](https://www.fairmat.tech)
+- [Terms of service](https://www.fairmat.tech/legal-notice)
+- [Privacy policy](https://www.fairmat.tech/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 2.2** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 1.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 44.6 |
+| Discoverability | 35.7 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
@@ -140,7 +142,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fairmattech: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Fairmat: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
